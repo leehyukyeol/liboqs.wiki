@@ -1,0 +1,1 @@
+Customization information is documented in [CONFIGURE.md](https://github.com/open-quantum-safe/liboqs/blob/main/CONFIGURE.md)
